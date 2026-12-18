@@ -4,7 +4,7 @@ export default function PrivacyPolicyPage() {
   return (
     <div className="container mx-auto px-4 py-12 max-w-4xl">
       <h1 className="display mb-3 text-4xl md:text-5xl">PRIVACY POLICY</h1>
-      <p className="text-muted-foreground mb-8">Last updated November 22, 2026</p>
+      <p className="text-muted-foreground mb-8">Last updated December 18, 2026</p>
 
       <div className="space-y-6 text-foreground">
         <p>
@@ -224,8 +224,11 @@ export default function PrivacyPolicyPage() {
             </li>
             <li>
               <em>Mobile Device Data.</em> The app does not collect your device ID, advertising
-              identifier, or a record of which features you use, and it contains no analytics,
-              advertising, or crash-reporting tools. If you allow location access, the app uses your
+              identifier, or a record of which features you use. The app itself contains no
+              analytics, advertising, or crash-reporting tools. Our beer search service, which runs
+              on our servers and not in the app, uses an error monitoring service, and Apple may
+              share crash reports with us if you allow it; both are described under “Information
+              automatically collected” below. If you allow location access, the app uses your
               location on your device, and with Apple Maps, to find places near you; it does not
               send your location to us. When you search the beer catalog, the app sends the words
               you type to our beer search service, which passes them to Algolia, the search service
@@ -419,7 +422,10 @@ export default function PrivacyPolicyPage() {
           </p>
 
           <p className="mb-4">
-            <strong>If you are located in the EU or UK, this section applies to you.</strong>
+            <strong>
+              If you are located in the European Economic Area (EEA), which includes Norway and
+              Iceland, or in the UK, this section applies to you.
+            </strong>
           </p>
           <p className="mb-4">
             The General Data Protection Regulation (GDPR) and UK GDPR require us to explain the
@@ -439,26 +445,16 @@ export default function PrivacyPolicyPage() {
               with you.
             </li>
             <li>
-              <strong>Legitimate Interests.</strong> We may process your information when we believe
-              it is reasonably necessary to achieve our legitimate business interests and those
-              interests do not outweigh your interests and fundamental rights and freedoms. For
-              example, we may process your personal information for some of the purposes described
-              in order to:
+              <strong>Legitimate Interests.</strong> We may process your information when it is
+              necessary for our legitimate interests, unless your interests or fundamental rights
+              and freedoms override them. Our legitimate interests are to:
               <ul className="list-circle pl-6 mt-2 space-y-1">
+                <li>Answer the searches you make in the app and send back results</li>
                 <li>
-                  Send users information about special offers and discounts on our products and
-                  services
+                  Keep the app, our beer search service, and this website working and secure, and
+                  find and fix errors
                 </li>
-                <li>
-                  Analyze how our Services are used so we can improve them to engage and retain
-                  users
-                </li>
-                <li>Support our marketing activities</li>
-                <li>Diagnose problems and/or prevent fraudulent activities</li>
-                <li>
-                  Understand how our users use our products and services so we can improve user
-                  experience
-                </li>
+                <li>Reply to messages you send us</li>
               </ul>
             </li>
             <li>
@@ -792,7 +788,7 @@ export default function PrivacyPolicyPage() {
                     contact number, unique personal identifier, online identifier, Internet Protocol
                     address, email address, and account name
                   </td>
-                  <td className="border border-border p-2 text-center">NO</td>
+                  <td className="border border-border p-2 text-center">YES</td>
                 </tr>
                 <tr>
                   <td className="border border-border p-2">
@@ -836,7 +832,7 @@ export default function PrivacyPolicyPage() {
                     interactions with our and other websites, applications, systems, and
                     advertisements
                   </td>
-                  <td className="border border-border p-2 text-center">NO</td>
+                  <td className="border border-border p-2 text-center">YES</td>
                 </tr>
                 <tr>
                   <td className="border border-border p-2">G. Geolocation data</td>
@@ -892,9 +888,13 @@ export default function PrivacyPolicyPage() {
           </div>
 
           <p className="mb-4">
-            Our servers and hosting providers receive IP addresses, Algolia receives the words you
-            search for, and Sentry receives error reports, only as described under “Information
-            automatically collected” in section 1.
+            The YES under A. Identifiers is for IP addresses and email addresses. Our servers and
+            hosting providers receive your IP address with each request, and our beer search service
+            does not record it. If you email us, we receive your email address and what you write.
+            The YES under F. Internet or other similar network activity is for the words you search
+            for in the app: our beer search service passes them to Algolia, without your IP address,
+            and does not keep them. Sentry receives error reports without your IP address or your
+            search words. All of this is as described in section 1.
           </p>
 
           <p className="mb-4">
@@ -925,20 +925,21 @@ export default function PrivacyPolicyPage() {
             <strong>Will your information be shared with anyone else?</strong>
           </p>
           <p className="mb-4">
-            We may disclose your personal information with our service providers pursuant to a
-            written contract between us and each service provider. Learn more about how we disclose
-            personal information to in the section, “WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL
-            INFORMATION?”
+            We disclose personal information only as described in section 4, “WHEN AND WITH WHOM DO
+            WE SHARE YOUR PERSONAL INFORMATION?”, and where the law requires it. In practice, our
+            hosting providers receive your IP address with each request, Sentry receives error
+            reports, and Algolia receives the words you search for, without your IP address, so that
+            the app and this website work. If our business is sold or merged, information may also
+            pass as described under “Business Transfers” in section 4.
           </p>
           <p className="mb-4">
-            We may use your personal information for our own business purposes, such as for
-            undertaking internal research for technological development and demonstration. This is
-            not considered to be “selling” of your personal information.
+            We use your personal information only to run, secure, and troubleshoot the app and this
+            website, and to reply to you. This is not “selling” of your personal information.
           </p>
           <p className="mb-4">
-            We have not disclosed, sold, or shared any personal information to third parties for a
-            business or commercial purpose in the preceding twelve (12) months. We will not sell or
-            share personal information in the future belonging to website visitors, users, and other
+            In the preceding twelve (12) months, we have not sold or shared any personal
+            information, and we have disclosed it only as described above. We will not sell or share
+            personal information in the future belonging to website visitors, users, and other
             consumers.
           </p>
 
