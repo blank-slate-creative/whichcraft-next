@@ -4,7 +4,7 @@ export default function PrivacyPolicyPage() {
   return (
     <div className="container mx-auto px-4 py-12 max-w-4xl">
       <h1 className="display mb-3 text-4xl md:text-5xl">PRIVACY POLICY</h1>
-      <p className="text-muted-foreground mb-8">Last updated December 18, 2026</p>
+      <p className="text-muted-foreground mb-8">Last updated December 22, 2026</p>
 
       <div className="space-y-6 text-foreground">
         <p>
@@ -24,7 +24,7 @@ export default function PrivacyPolicyPage() {
             feeds or public profiles, no noise—just you and your brewlist, shared only with people
             you choose.
           </li>
-          <li>Engage with us in other related ways, including any marketing or events</li>
+          <li>Engage with us in other related ways, such as by emailing us</li>
         </ul>
 
         <p>
@@ -61,11 +61,9 @@ export default function PrivacyPolicyPage() {
             information from third parties.
           </li>
           <li>
-            <strong>How do we process your information?</strong> We process your information to
-            provide, improve, and administer our Services, communicate with you, for security and
-            fraud prevention, and to comply with law. We may also process your information for other
-            purposes with your consent. We process your information only when we have a valid legal
-            reason to do so.
+            <strong>How do we process your information?</strong> We process your information to run,
+            secure, and troubleshoot the app and this website, to reply to you, and to meet legal
+            duties. We process your information only when we have a valid legal reason to do so.
           </li>
           <li>
             <strong>
@@ -86,17 +84,12 @@ export default function PrivacyPolicyPage() {
           </li>
           <li>
             <strong>How do you exercise your rights?</strong> The easiest way to exercise your
-            rights is by submitting a{' '}
-            <a
-              href="https://app.termly.io/dsar/882941c0-c787-48e2-b4c5-79a970232c6a"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-primary hover:underline"
-            >
-              data subject access request
+            rights is by emailing{' '}
+            <a href="mailto:privacy@blankslate.biz" className="text-primary hover:underline">
+              privacy@blankslate.biz
             </a>
-            , or by contacting us. We will consider and act upon any request in accordance with
-            applicable data protection laws.
+            . We will consider and act upon any request in accordance with applicable data
+            protection laws.
           </li>
         </ul>
 
@@ -343,13 +336,12 @@ export default function PrivacyPolicyPage() {
             2. HOW DO WE PROCESS YOUR INFORMATION?
           </h2>
           <p className="italic mb-4">
-            In Short: We process your information to provide, improve, and administer our Services,
-            communicate with you, for security and fraud prevention, and to comply with law. We may
-            also process your information for other purposes with your prior explicit consent.
+            In Short: We process your information to run, secure, and troubleshoot the app and this
+            website, to reply to you, and to meet legal duties.
           </p>
           <p className="mb-4">
-            We process your personal information for a variety of reasons, depending on how you
-            interact with our Services, including:
+            We process your personal information for these reasons, depending on how you interact
+            with our Services:
           </p>
           <ul className="list-disc pl-6 space-y-2 mb-4">
             <li>
@@ -362,44 +354,17 @@ export default function PrivacyPolicyPage() {
               have with the requested service.
             </li>
             <li>
-              <strong>To send administrative information to you.</strong> We may process your
-              information to send you details about our products and services, changes to our terms
-              and policies, and other similar information.
-            </li>
-            <li>
               <strong>Tips.</strong> If you leave a tip, Apple handles the payment under its own
               terms and privacy policy. The app sends nothing about your tip to us.
             </li>
             <li>
-              <strong>To enable user-to-user communications.</strong> We may process your
-              information if you choose to use any of our offerings that allow for communication
-              with another user.
+              <strong>To keep our Services working and secure.</strong> We may process your
+              information to keep the app, our beer search service, and this website working and
+              secure, to find and fix errors, and to prevent fraud and abuse.
             </li>
             <li>
-              <strong>To request feedback.</strong> We may process your information when necessary
-              to request feedback and to contact you about your use of our Services.
-            </li>
-            <li>
-              <strong>To send you marketing and promotional communications.</strong> We may process
-              the personal information you send to us for our marketing purposes, if this is in
-              accordance with your marketing preferences. You can opt out of our marketing emails at
-              any time.
-            </li>
-            <li>
-              <strong>To protect our Services.</strong> We may process your information as part of
-              our efforts to keep our Services safe and secure, including fraud monitoring and
-              prevention.
-            </li>
-            <li>
-              <strong>To identify usage trends.</strong> We may process information about how you
-              use our Services to better understand how they are being used so we can improve them.
-            </li>
-            <li>
-              <strong>
-                To determine the effectiveness of our marketing and promotional campaigns.
-              </strong>{' '}
-              We may process your information to better understand how to provide marketing and
-              promotional campaigns that are most relevant to you.
+              <strong>To meet legal duties.</strong> We may process your information to comply with
+              the law and to exercise or defend our legal rights.
             </li>
             <li>
               <strong>To save or protect an individual's vital interest.</strong> We may process
@@ -518,10 +483,6 @@ export default function PrivacyPolicyPage() {
             </li>
             <li>If the collection is solely for journalistic, artistic, or literary purposes</li>
             <li>If the information is publicly available and is specified by the regulations</li>
-            <li>
-              We may disclose de-identified information for approved research or statistics
-              projects, subject to ethics oversight and confidentiality commitments
-            </li>
           </ul>
         </section>
 
@@ -634,8 +595,8 @@ export default function PrivacyPolicyPage() {
             take reasonable measures to promptly delete such data from our records. If you become
             aware of any data we may have collected from children under age 18 or the equivalent age
             as specified by law in your jurisdiction, please contact us at{' '}
-            <a href="mailto:privacy@whichcraft.beer" className="text-primary hover:underline">
-              privacy@whichcraft.beer
+            <a href="mailto:privacy@blankslate.biz" className="text-primary hover:underline">
+              privacy@blankslate.biz
             </a>
             .
           </p>
@@ -903,8 +864,7 @@ export default function PrivacyPolicyPage() {
             context of:
           </p>
           <ul className="list-disc pl-6 space-y-2 mb-4">
-            <li>Receiving help through our customer support channels;</li>
-            <li>Participation in customer surveys or contests; and</li>
+            <li>Receiving help through our customer support channels; and</li>
             <li>Facilitation in the delivery of our Services and to respond to your inquiries.</li>
           </ul>
 
@@ -934,7 +894,8 @@ export default function PrivacyPolicyPage() {
           </p>
           <p className="mb-4">
             We use your personal information only to run, secure, and troubleshoot the app and this
-            website, and to reply to you. This is not “selling” of your personal information.
+            website, to reply to you, and to meet legal duties. This is not “selling” of your
+            personal information.
           </p>
           <p className="mb-4">
             In the preceding twelve (12) months, we have not sold or shared any personal
@@ -1016,18 +977,9 @@ export default function PrivacyPolicyPage() {
 
           <h3 className="text-xl font-semibold mt-6 mb-3">How to Exercise Your Rights</h3>
           <p className="mb-4">
-            To exercise these rights, you can contact us by submitting a{' '}
-            <a
-              href="https://app.termly.io/dsar/882941c0-c787-48e2-b4c5-79a970232c6a"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-primary hover:underline"
-            >
-              data subject access request
-            </a>
-            , by emailing us at{' '}
-            <a href="mailto:support@whichcraft.beer" className="text-primary hover:underline">
-              support@whichcraft.beer
+            To exercise these rights, you can contact us by emailing{' '}
+            <a href="mailto:privacy@blankslate.biz" className="text-primary hover:underline">
+              privacy@blankslate.biz
             </a>
             , or by referring to the contact details at the bottom of this document.
           </p>
@@ -1103,8 +1055,8 @@ export default function PrivacyPolicyPage() {
           </h2>
           <p className="mb-4">
             If you have questions or comments about this notice, you may email us at{' '}
-            <a href="mailto:privacy@whichcraft.beer" className="text-primary hover:underline">
-              privacy@whichcraft.beer
+            <a href="mailto:privacy@blankslate.biz" className="text-primary hover:underline">
+              privacy@blankslate.biz
             </a>{' '}
             or contact us by post at:
           </p>
@@ -1129,14 +1081,9 @@ export default function PrivacyPolicyPage() {
             information. You may also have the right to withdraw your consent to our processing of
             your personal information. These rights may be limited in some circumstances by
             applicable law. To request to review, update, or delete your personal information,
-            please fill out and submit a{' '}
-            <a
-              href="https://app.termly.io/dsar/882941c0-c787-48e2-b4c5-79a970232c6a"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-primary hover:underline"
-            >
-              data subject access request
+            please email{' '}
+            <a href="mailto:privacy@blankslate.biz" className="text-primary hover:underline">
+              privacy@blankslate.biz
             </a>
             .
           </p>
