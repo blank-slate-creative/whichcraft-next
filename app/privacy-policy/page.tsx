@@ -21,8 +21,8 @@ export default function PrivacyPolicyPage() {
           </li>
           <li>
             Use WhichCraft. WhichCraft is the fastest way to track the beers you drink. No ads, no
-            feeds or public profiles, no noise—just you and your brewlist, shared only with people
-            you choose.
+            feeds or public profiles, no noise—just you and your brewlist, shared only when you
+            choose to share it.
           </li>
           <li>Engage with us in other related ways, such as by emailing us</li>
         </ul>
@@ -42,8 +42,8 @@ export default function PrivacyPolicyPage() {
         <h2 className="text-2xl font-semibold mt-8 mb-4">SUMMARY OF KEY POINTS</h2>
         <p className="italic mb-4">
           This summary provides key points from our Privacy Notice, but you can find out more
-          details about any of these topics by clicking the link following each key point or by
-          using our table of contents below to find the section you are looking for.
+          details about any of these topics by using our table of contents below to find the section
+          you are looking for.
         </p>
 
         <ul className="space-y-4">
@@ -53,12 +53,14 @@ export default function PrivacyPolicyPage() {
             with us and the Services, the choices you make, and the products and features you use.
           </li>
           <li>
-            <strong>Do we process any sensitive personal information?</strong> We do not process
-            sensitive personal information.
+            <strong>Do we process any sensitive personal information?</strong> We do not receive or
+            store sensitive personal information. The app uses your location only if you allow it,
+            as section 1 describes.
           </li>
           <li>
-            <strong>Do we collect any information from third parties?</strong> We do not collect any
-            information from third parties.
+            <strong>Do we collect any information from third parties?</strong> We do not collect
+            information about you from third parties, except that Apple may share crash reports with
+            us if you turn on sharing with app developers in your device’s settings.
           </li>
           <li>
             <strong>How do we process your information?</strong> We process your information to run,
@@ -182,7 +184,9 @@ export default function PrivacyPolicyPage() {
             participate in activities on the Services, or otherwise when you contact us.
           </p>
           <p className="mb-4">
-            <strong>Sensitive Information.</strong> We do not process sensitive information.
+            <strong>Sensitive Information.</strong> We do not receive or store sensitive
+            information. The app uses your device’s location only if you allow it, and does not send
+            it to us.
           </p>
           <p className="mb-4">
             <strong>Payment Data.</strong> We do not collect your payment instrument number or the
@@ -200,20 +204,28 @@ export default function PrivacyPolicyPage() {
             .
           </p>
           <p className="mb-4">
-            <strong>Application Data.</strong> If you use our application(s), we also may collect
-            the following information if you choose to provide us with access or permission:
+            <strong>Application Data.</strong> This is what our application(s) can access on your
+            device, and what leaves it:
           </p>
           <ul className="list-disc pl-6 space-y-2 mb-4">
             <li>
-              <em>Geolocation Information.</em> We may request access or permission to track
-              location-based information from your mobile device, either continuously or while you
-              are using our mobile application(s), to provide certain location-based services. If
-              you wish to change our access or permissions, you may do so in your device's settings.
+              <em>Location.</em> If you allow it, the app reads your device’s location while you are
+              using the app. It does not ask to use your location in the background. It uses your
+              location to find places near you, to attach a place to a tasting, and to show
+              distances and your places on a map. To do this, the app sends your location, and the
+              words you type to search for a place, to Apple’s map and address services, under
+              Apple’s privacy policy. It does not send your location to us. The places you save,
+              with their names, addresses, and map coordinates, are stored on your device and, if
+              you use iCloud, in your own iCloud. You can change the permission at any time in your
+              device’s settings.
             </li>
             <li>
-              <em>Mobile Device Access.</em> We may request access or permission to certain features
-              from your mobile device, including your mobile device's camera, and other features. If
-              you wish to change our access or permissions, you may do so in your device's settings.
+              <em>Camera and photos.</em> If you allow it, the app uses your device’s camera so you
+              can attach a photo to a tasting. You can also choose a photo from your library; the
+              app receives only the photo you choose and needs no library permission. A photo you
+              add is stored with the tasting on your device and, if you use iCloud, in your own
+              iCloud. It is not sent to us and is not part of a list you share. You can change the
+              camera permission at any time in your device’s settings.
             </li>
             <li>
               <em>Mobile Device Data.</em> The app does not collect your device ID, advertising
@@ -221,20 +233,20 @@ export default function PrivacyPolicyPage() {
               analytics, advertising, or crash-reporting tools. Our beer search service, which runs
               on our servers and not in the app, uses an error monitoring service, and Apple may
               share crash reports with us if you allow it; both are described under “Information
-              automatically collected” below. If you allow location access, the app uses your
-              location on your device, and with Apple Maps, to find places near you; it does not
-              send your location to us. When you search the beer catalog, the app sends the words
-              you type to our beer search service, which passes them to Algolia, the search service
-              that hosts the beer catalog, to return results. Algolia receives your search words but
-              not your IP address, and may keep them for a limited time. Beer label images load
-              directly from the catalog’s image server, which, like any internet service, receives
-              your IP address in order to send them. What our servers and service providers receive
-              with each request is described under “Information automatically collected” below.
+              automatically collected” below. When you search the beer catalog, the app sends the
+              words you type to our beer search service, which passes them to Algolia, the search
+              service that hosts the beer catalog, to return results. Algolia receives your search
+              words but not your IP address, and may keep them for a limited time. Beer label images
+              load directly from the catalog’s image server, which, like any internet service,
+              receives your IP address in order to send them. What our servers and service providers
+              receive with each request is described under “Information automatically collected”
+              below.
             </li>
           </ul>
           <p className="mb-4">
-            This information is primarily needed to maintain the security and operation of our
-            application(s) and for troubleshooting. We do not use it for analytics or advertising.
+            The app uses your location and photos only for the features above. The information that
+            reaches our servers and service providers is used to run, secure, and troubleshoot the
+            app. We do not use any of it for analytics or advertising.
           </p>
           <p className="mb-4">
             All personal information that you provide to us must be true, complete, and accurate,
@@ -507,7 +519,16 @@ export default function PrivacyPolicyPage() {
               <strong>Service providers.</strong> Our hosting providers, Algolia (beer catalog
               search), and Sentry (error monitoring) receive the information described under “Mobile
               Device Data” and “Information automatically collected” in section 1, so that we can
-              answer requests and fix problems.
+              answer requests and fix problems. Our email providers receive the messages you send
+              us, and Anthropic receives them as described in section 5, so that we can read and
+              answer them.
+            </li>
+            <li>
+              <strong>Apple and the catalog’s image server.</strong> When you use the map and place
+              features, your device sends your location and place searches to Apple, under Apple’s
+              privacy policy. If you use iCloud, the app keeps your brewlist, places, and photos in
+              your own iCloud, which Apple runs. When the app shows a beer label, your device asks
+              the catalog’s image server for it, and that server receives your IP address.
             </li>
           </ul>
           <p className="mb-4">
@@ -523,12 +544,16 @@ export default function PrivacyPolicyPage() {
           </h2>
           <p className="italic mb-4">
             In Short: No. WhichCraft does not offer products, features, or tools powered by
-            artificial intelligence.
+            artificial intelligence. If you email us, AI tools help us handle your message.
           </p>
           <p className="mb-4">
             WhichCraft does not offer products, features, or tools powered by artificial
-            intelligence, machine learning, or similar technologies, and we do not share your
-            information with any artificial intelligence service provider.
+            intelligence, machine learning, or similar technologies, and the app sends nothing to an
+            artificial intelligence service provider. Email is different. If you email us, our own
+            AI assistants, which run on Anthropic’s models, may read your message and draft a reply.
+            Our email provider for privacy@blankslate.biz also says it passes the messages in our
+            inbox to Anthropic, which sorts them automatically, and that neither of them uses the
+            messages to train models.
           </p>
         </section>
 
@@ -608,8 +633,9 @@ export default function PrivacyPolicyPage() {
             In Short: Depending on your state of residence in the US or in some regions, such as the
             European Economic Area (EEA), United Kingdom (UK), Switzerland, and Canada, you have
             rights that allow you greater access to and control over your personal information.
-            WhichCraft has no user accounts: your brewlist stays on your devices and in your own
-            iCloud, where you can review, change, or delete it at any time.
+            WhichCraft has no user accounts: your brewlist is kept on your devices and in your own
+            iCloud, where you can review, change, or delete it at any time. A list you choose to
+            share also reaches the people you share it with.
           </p>
           <p className="mb-4">
             In some regions (like the EEA, UK, Switzerland, and Canada), you have certain rights
@@ -632,7 +658,7 @@ export default function PrivacyPolicyPage() {
             If you are located in the EEA or UK and you believe we are unlawfully processing your
             personal information, you also have the right to complain to your{' '}
             <a
-              href="https://ec.europa.eu/justice/data-protection/bodies/authorities/index_en.htm"
+              href="https://www.edpb.europa.eu/about-edpb/our-members_en"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary hover:underline"
@@ -704,6 +730,11 @@ export default function PrivacyPolicyPage() {
             Because there currently is not an industry or legal standard for recognizing or honoring
             DNT signals, we do not respond to them at this time.
           </p>
+          <p className="mb-4">
+            Neither the app nor this website contains advertising or analytics tools from other
+            companies, and we are not aware of any other company collecting information about your
+            activity over time across other apps or websites through them.
+          </p>
         </section>
 
         <section id="uslaws" className="scroll-mt-20">
@@ -726,10 +757,9 @@ export default function PrivacyPolicyPage() {
           </h3>
           <p className="mb-4">
             The table below shows the categories of personal information we have collected in the
-            past twelve (12) months. The table includes illustrative examples of each category and
-            does not reflect the personal information we collect from you. For a comprehensive
-            inventory of all personal information we process, please refer to the section "WHAT
-            INFORMATION DO WE COLLECT?"
+            past twelve (12) months. The examples in each category are illustrations: YES does not
+            mean we collect every example listed. For a comprehensive inventory of all personal
+            information we process, please refer to the section "WHAT INFORMATION DO WE COLLECT?"
           </p>
 
           <div className="overflow-x-auto">
@@ -855,7 +885,9 @@ export default function PrivacyPolicyPage() {
             The YES under F. Internet or other similar network activity is for the words you search
             for in the app: our beer search service passes them to Algolia, without your IP address,
             and does not keep them. Sentry receives error reports without your IP address or your
-            search words. All of this is as described in section 1.
+            search words. All of this is as described in section 1. G. Geolocation data is NO
+            because we do not receive your location: the app reads it on your device and sends it to
+            Apple for the map and place features, as described in section 1.
           </p>
 
           <p className="mb-4">
@@ -889,8 +921,12 @@ export default function PrivacyPolicyPage() {
             WE SHARE YOUR PERSONAL INFORMATION?”, and where the law requires it. In practice, our
             hosting providers receive your IP address with each request, Sentry receives error
             reports, and Algolia receives the words you search for, without your IP address, so that
-            the app and this website work. If our business is sold or merged, information may also
-            pass as described under “Business Transfers” in section 4.
+            the app and this website work. Apple receives your location and place searches when you
+            use the map and place features, and holds what the app keeps in your own iCloud. The
+            catalog’s image server receives your IP address when the app loads a label image. Our
+            email providers and Anthropic receive the messages you send us. If our business is sold
+            or merged, information may also pass as described under “Business Transfers” in section
+            4.
           </p>
           <p className="mb-4">
             We use your personal information only to run, secure, and troubleshoot the app and this
@@ -1041,11 +1077,10 @@ export default function PrivacyPolicyPage() {
           </p>
           <p className="mb-4">
             We may update this Privacy Notice from time to time. The updated version will be
-            indicated by an updated “Revised” date at the top of this Privacy Notice. If we make
-            material changes to this Privacy Notice, we may notify you either by prominently posting
-            a notice of such changes or by directly sending you a notification. We encourage you to
-            review this Privacy Notice frequently to be informed of how we are protecting your
-            information.
+            indicated by an updated “Last updated” date at the top of this Privacy Notice. If we
+            make material changes to this Privacy Notice, we may notify you by prominently posting a
+            notice of such changes. We encourage you to review this Privacy Notice frequently to be
+            informed of how we are protecting your information.
           </p>
         </section>
 

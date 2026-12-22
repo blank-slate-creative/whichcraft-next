@@ -5,7 +5,7 @@ export default function TermsOfServicePage() {
   return (
     <div className="container mx-auto px-4 py-12 max-w-4xl">
       <h1 className="display mb-3 text-4xl md:text-5xl">TERMS OF SERVICE</h1>
-      <p className="text-muted-foreground mb-8">Last updated October 18, 2026</p>
+      <p className="text-muted-foreground mb-8">Last updated December 22, 2026</p>
 
       <div className="space-y-6 text-foreground">
         <section>
@@ -28,12 +28,12 @@ export default function TermsOfServicePage() {
           </p>
           <p className="mt-4">
             WhichCraft is the fastest way to track the beers you drink. No ads, no feeds or public
-            profiles, no noise—just you and your brewlist, shared only with people you choose.
+            profiles, no noise—just you and your brewlist, shared only when you choose to share it.
           </p>
           <p className="mt-4">
             You can contact us by email at{' '}
-            <a href="mailto:eric@blankslate.biz" className="text-primary hover:underline">
-              eric@blankslate.biz
+            <a href="mailto:hello@blankslate.biz" className="text-primary hover:underline">
+              hello@blankslate.biz
             </a>{' '}
             or by mail to 278 W Rand Rd, Ste 1 PMB 1015, Arlington Heights, IL 60004, United
             States.
@@ -252,8 +252,8 @@ export default function TermsOfServicePage() {
           <p className="mt-4">
             If you wish to make any use of the Services, Content, or Marks other than as set out in
             this section or elsewhere in our Legal Terms, please address your request to:{' '}
-            <a href="mailto:eric@blankslate.biz" className="text-primary hover:underline">
-              eric@blankslate.biz
+            <a href="mailto:hello@blankslate.biz" className="text-primary hover:underline">
+              hello@blankslate.biz
             </a>
             . If we ever grant you the permission to post, reproduce, or publicly display any part
             of our Services or Content, you must identify us as the owners or licensors of the
@@ -948,8 +948,8 @@ export default function TermsOfServicePage() {
           <p className="font-bold">Arlington Heights, IL 60004</p>
           <p className="font-bold">United States</p>
           <p className="mt-4 font-bold">
-            <a href="mailto:eric@blankslate.biz" className="text-primary hover:underline">
-              eric@blankslate.biz
+            <a href="mailto:hello@blankslate.biz" className="text-primary hover:underline">
+              hello@blankslate.biz
             </a>
           </p>
         </section>
