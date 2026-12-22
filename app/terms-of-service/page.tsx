@@ -256,10 +256,10 @@ export default function TermsOfServicePage() {
             <a href="mailto:hello@blankslate.biz" className="text-primary hover:underline">
               hello@blankslate.biz
             </a>
-            . If we ever grant you the permission to post, reproduce, or publicly display any part
-            of our Services or Content, you must identify us as the owners or licensors of the
-            Services, Content, or Marks and ensure that any copyright or proprietary notice appears
-            or is visible on posting, reproducing, or displaying our Content.
+            . If we ever grant you permission to post, reproduce, or publicly display any part of
+            the Services, Content, or Marks that we own or license, you must identify us as its
+            owners or licensors and ensure that any copyright or proprietary notice appears or is
+            visible on posting, reproducing, or displaying it.
           </p>
           <p className="mt-4">
             We reserve all rights not expressly granted to you in and to the Services, Content, and
