@@ -59,7 +59,7 @@ export default function TermsOfServicePage() {
           </p>
           <p className="mt-4">
             The Services are intended for users who are at least 18 years old. Persons under the age
-            of 18 are not permitted to use or register for the Services.
+            of 18 are not permitted to use the Services.
           </p>
           <p className="mt-4">
             We recommend that you print a copy of these Legal Terms for your records.
@@ -207,14 +207,15 @@ export default function TermsOfServicePage() {
 
           <h3 className="text-xl font-semibold mt-6 mb-3">Our intellectual property</h3>
           <p>
-            We are the owner or the licensee of all intellectual property rights in our Services,
-            including all source code, databases, functionality, software, website designs, audio,
-            video, text, photographs, and graphics in the Services (collectively, the &ldquo;
-            <strong>Content</strong>&rdquo;), as well as the trademarks, service marks, and logos
-            contained therein (the &ldquo;<strong>Marks</strong>&rdquo;).
+            We own or license the intellectual property rights in the source code, software,
+            functionality, website designs, text, and graphics that we make for our Services. Beer
+            names, details, and label images in search results belong to their owners, and we claim
+            no ownership of them. All of this material in the Services is the &ldquo;
+            <strong>Content</strong>&rdquo;, and our trademarks, service marks, and logos in the
+            Services are the &ldquo;<strong>Marks</strong>&rdquo;.
           </p>
           <p className="mt-4">
-            Our Content and Marks are protected by copyright and trademark laws (and various other
+            The Content and Marks are protected by copyright and trademark laws (and various other
             intellectual property rights and unfair competition laws) and treaties in the United
             States and around the world.
           </p>
@@ -255,10 +256,10 @@ export default function TermsOfServicePage() {
             <a href="mailto:hello@blankslate.biz" className="text-primary hover:underline">
               hello@blankslate.biz
             </a>
-            . If we ever grant you the permission to post, reproduce, or publicly display any part
-            of our Services or Content, you must identify us as the owners or licensors of the
-            Services, Content, or Marks and ensure that any copyright or proprietary notice appears
-            or is visible on posting, reproducing, or displaying our Content.
+            . If we ever grant you permission to post, reproduce, or publicly display any part of
+            the Services, Content, or Marks that we own or license, you must identify us as its
+            owners or licensors and ensure that any copyright or proprietary notice appears or is
+            visible on posting, reproducing, or displaying it.
           </p>
           <p className="mt-4">
             We reserve all rights not expressly granted to you in and to the Services, Content, and
@@ -586,34 +587,34 @@ export default function TermsOfServicePage() {
             use with the App.
           </p>
 
-          <h3 className="text-xl font-semibold mt-6 mb-3">Apple and Android Devices</h3>
+          <h3 className="text-xl font-semibold mt-6 mb-3">Apple Devices</h3>
           <p>
-            The following terms apply when you use the App obtained from either the Apple Store or
-            Google Play (each an &ldquo;App Distributor&rdquo;) to access the Services: (1) the
-            license granted to you for our App is limited to a non-transferable license to use the
-            application on a device that utilizes the Apple iOS or Android operating systems, as
-            applicable, and in accordance with the usage rules set forth in the applicable App
-            Distributor’s terms of service; (2) we are responsible for providing any maintenance and
-            support services with respect to the App as specified in the terms and conditions of
-            this mobile application license contained in these Legal Terms or as otherwise required
-            under applicable law, and you acknowledge that each App Distributor has no obligation
-            whatsoever to furnish any maintenance and support services with respect to the App; (3)
-            in the event of any failure of the App to conform to any applicable warranty, you may
-            notify the applicable App Distributor, and the App Distributor, in accordance with its
-            terms and policies, may refund the purchase price, if any, paid for the App, and to the
-            maximum extent permitted by applicable law, the App Distributor will have no other
-            warranty obligation whatsoever with respect to the App; (4) you represent and warrant
-            that (i) you are not located in a country that is subject to a US government embargo, or
-            that has been designated by the US government as a &ldquo;terrorist supporting&rdquo;
-            country and (ii) you are not listed on any US government list of prohibited or
-            restricted parties; (5) you must comply with applicable third-party terms of agreement
-            when using the App, e.g., if you have a VoIP application, then you must not be in
-            violation of their wireless data service agreement when using the App; and (6) you
-            acknowledge and agree that the App Distributors are third-party beneficiaries of the
-            terms and conditions in this mobile application license contained in these Legal Terms,
-            and that each App Distributor will have the right (and will be deemed to have accepted
-            the right) to enforce the terms and conditions in this mobile application license
-            contained in these Legal Terms against you as a third-party beneficiary thereof.
+            The following terms apply when you use the App obtained from the Apple App Store (an
+            &ldquo;App Distributor&rdquo;) to access the Services: (1) the license granted to you
+            for our App is limited to a non-transferable license to use the application on a device
+            that utilizes an Apple operating system, and in accordance with the usage rules set
+            forth in the applicable App Distributor’s terms of service; (2) we are responsible for
+            providing any maintenance and support services with respect to the App as specified in
+            the terms and conditions of this mobile application license contained in these Legal
+            Terms or as otherwise required under applicable law, and you acknowledge that each App
+            Distributor has no obligation whatsoever to furnish any maintenance and support services
+            with respect to the App; (3) in the event of any failure of the App to conform to any
+            applicable warranty, you may notify the applicable App Distributor, and the App
+            Distributor, in accordance with its terms and policies, may refund the purchase price,
+            if any, paid for the App, and to the maximum extent permitted by applicable law, the App
+            Distributor will have no other warranty obligation whatsoever with respect to the App;
+            (4) you represent and warrant that (i) you are not located in a country that is subject
+            to a US government embargo, or that has been designated by the US government as a
+            &ldquo;terrorist supporting&rdquo; country and (ii) you are not listed on any US
+            government list of prohibited or restricted parties; (5) you must comply with applicable
+            third-party terms of agreement when using the App, e.g., if you have a VoIP application,
+            then you must not be in violation of their wireless data service agreement when using
+            the App; and (6) you acknowledge and agree that the App Distributors are third-party
+            beneficiaries of the terms and conditions in this mobile application license contained
+            in these Legal Terms, and that each App Distributor will have the right (and will be
+            deemed to have accepted the right) to enforce the terms and conditions in this mobile
+            application license contained in these Legal Terms against you as a third-party
+            beneficiary thereof.
           </p>
         </section>
 
@@ -876,13 +877,14 @@ export default function TermsOfServicePage() {
         <section id="userdata" className="scroll-mt-20">
           <h2 className="text-2xl font-semibold mt-8 mb-4">18. USER DATA</h2>
           <p>
-            We will maintain certain data that you transmit to the Services for the purpose of
-            managing the performance of the Services, as well as data relating to your use of the
-            Services. Although we perform regular routine backups of data, you are solely
-            responsible for all data that you transmit or that relates to any activity you have
-            undertaken using the Services. You agree that we shall have no liability to you for any
-            loss or corruption of any such data, and you hereby waive any right of action against us
-            arising from any such loss or corruption of such data.
+            Your brewlist, tasting notes, places, and photos are stored on your device and, if you
+            use iCloud, in your own iCloud. The app does not send them to us, we do not back them
+            up, and we cannot restore them for you. The limited data our servers and service
+            providers handle is described in our Privacy Policy. You are solely responsible for all
+            data that you transmit or that relates to any activity you have undertaken using the
+            Services. You agree that we shall have no liability to you for any loss or corruption of
+            any such data, and you hereby waive any right of action against us arising from any such
+            loss or corruption of such data.
           </p>
         </section>
 

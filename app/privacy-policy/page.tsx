@@ -551,9 +551,9 @@ export default function PrivacyPolicyPage() {
             intelligence, machine learning, or similar technologies, and the app sends nothing to an
             artificial intelligence service provider. Email is different. If you email us, our own
             AI assistants, which run on Anthropic’s models, may read your message and draft a reply.
-            Our email provider for privacy@blankslate.biz also says it passes the messages in our
-            inbox to Anthropic, which sorts them automatically, and that neither of them uses the
-            messages to train models.
+            Our email provider for privacy@blankslate.biz and hello@blankslate.biz also says it
+            passes the messages in those inboxes to Anthropic, which sorts them automatically, and
+            that neither of them uses the messages to train models.
           </p>
         </section>
 
