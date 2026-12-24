@@ -221,11 +221,14 @@ export default function PrivacyPolicyPage() {
             </li>
             <li>
               <em>Camera and photos.</em> If you allow it, the app uses your device’s camera so you
-              can attach a photo to a tasting. You can also choose a photo from your library; the
-              app receives only the photo you choose and needs no library permission. A photo you
-              add is stored with the tasting on your device and, if you use iCloud, in your own
-              iCloud. It is not sent to us and is not part of a list you share. You can change the
-              camera permission at any time in your device’s settings.
+              can attach a photo to a tasting. Versions of the app with Check a Menu also use it so
+              you can photograph a beer menu. You can also choose a photo from your library; the app
+              receives only the photo you choose and needs no library permission. A photo you add to
+              a tasting is stored with it on your device and, if you use iCloud, in your own iCloud.
+              It is not sent to us and is not part of a list you share. When you check a menu, your
+              device reads the words in the photo, and the app compares them with your brewlist. The
+              app does not save that photo or its words, or send them to us or anyone else. You can
+              change the camera permission at any time in your device’s settings.
             </li>
             <li>
               <em>Mobile Device Data.</em> The app does not collect your device ID, advertising
@@ -526,9 +529,10 @@ export default function PrivacyPolicyPage() {
             <li>
               <strong>Apple and the catalog’s image server.</strong> When you use the map and place
               features, your device sends your location and place searches to Apple, under Apple’s
-              privacy policy. If you use iCloud, the app keeps your brewlist, places, and photos in
-              your own iCloud, which Apple runs. When the app shows a beer label, your device asks
-              the catalog’s image server for it, and that server receives your IP address.
+              privacy policy. If you use iCloud, the app keeps your brewlist, places, and the photos
+              you add to tastings in your own iCloud, which Apple runs. When the app shows a beer
+              label, your device asks the catalog’s image server for it, and that server receives
+              your IP address.
             </li>
           </ul>
           <p className="mb-4">
@@ -543,14 +547,17 @@ export default function PrivacyPolicyPage() {
             5. DO WE OFFER ARTIFICIAL INTELLIGENCE-BASED PRODUCTS?
           </h2>
           <p className="italic mb-4">
-            In Short: No. WhichCraft does not offer products, features, or tools powered by
-            artificial intelligence. If you email us, AI tools help us handle your message.
+            In Short: No, with one exception that runs on your device: versions of the app with
+            Check a Menu use Apple’s text recognition to read a menu photo. If you email us, AI
+            tools help us handle your message.
           </p>
           <p className="mb-4">
-            WhichCraft does not offer products, features, or tools powered by artificial
-            intelligence, machine learning, or similar technologies, and the app sends nothing to an
-            artificial intelligence service provider. Email is different. If you email us, our own
-            AI assistants, which run on Anthropic’s models, may read your message and draft a reply.
+            Versions of the app with Check a Menu read the words in a menu photo with Apple’s text
+            recognition, which uses machine learning and runs on your device. WhichCraft does not
+            offer any other products, features, or tools powered by artificial intelligence, machine
+            learning, or similar technologies, and the app sends nothing to an artificial
+            intelligence service provider. Email is different. If you email us, our own AI
+            assistants, which run on Anthropic’s models, may read your message and draft a reply.
             Our email provider for privacy@blankslate.biz and hello@blankslate.biz also says it
             passes the messages in those inboxes to Anthropic, which sorts them automatically, and
             that neither of them uses the messages to train models. Messages you send to
