@@ -4,7 +4,7 @@ export default function PrivacyPolicyPage() {
   return (
     <div className="container mx-auto px-4 py-12 max-w-4xl">
       <h1 className="display mb-3 text-4xl md:text-5xl">PRIVACY POLICY</h1>
-      <p className="text-muted-foreground mb-8">Last updated December 22, 2026</p>
+      <p className="text-muted-foreground mb-8">Last updated December 24, 2026</p>
 
       <div className="space-y-6 text-foreground">
         <p>
@@ -553,7 +553,9 @@ export default function PrivacyPolicyPage() {
             AI assistants, which run on Anthropic’s models, may read your message and draft a reply.
             Our email provider for privacy@blankslate.biz and hello@blankslate.biz also says it
             passes the messages in those inboxes to Anthropic, which sorts them automatically, and
-            that neither of them uses the messages to train models.
+            that neither of them uses the messages to train models. Messages you send to
+            support@whichcraft.beer may also go to the hello@blankslate.biz inbox, and the same then
+            applies to them.
           </p>
         </section>
 
