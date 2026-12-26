@@ -4,7 +4,7 @@ export default function PrivacyPolicyPage() {
   return (
     <div className="container mx-auto px-4 py-12 max-w-4xl">
       <h1 className="display mb-3 text-4xl md:text-5xl">PRIVACY POLICY</h1>
-      <p className="text-muted-foreground mb-8">Last updated December 24, 2026</p>
+      <p className="text-muted-foreground mb-8">Last updated December 26, 2026</p>
 
       <div className="space-y-6 text-foreground">
         <p>
@@ -59,8 +59,9 @@ export default function PrivacyPolicyPage() {
           </li>
           <li>
             <strong>Do we collect any information from third parties?</strong> We do not collect
-            information about you from third parties, except that Apple may share crash reports with
-            us if you turn on sharing with app developers in your device’s settings.
+            information about you from third parties, with two exceptions. Apple may share crash
+            reports with us if you turn on sharing with app developers in your device’s settings.
+            And we can read a review you post on the App Store, as section 1 describes.
           </li>
           <li>
             <strong>How do we process your information?</strong> We process your information to run,
@@ -293,6 +294,15 @@ export default function PrivacyPolicyPage() {
               settings, Apple may share crash reports with us, under Apple’s privacy policy. The app
               itself sends us none.
             </li>
+            <li>
+              <em>App Store reviews.</em> If you rate or review WhichCraft in the App Store, that is
+              public. Apple shows a written review on WhichCraft’s App Store page with the name you
+              use for reviews, and we can read it too. If it gives WhichCraft three stars or fewer,
+              we may also copy its words, without the name shown with it, into our private project
+              tracker on GitHub, to help us fix what went wrong. We aim to delete those words within
+              about a year. We may keep its stars, date and country, and Apple’s number for it, for
+              longer. Please leave out anything private.
+            </li>
           </ul>
           <p className="mb-4">
             We use this information only to run, secure, and troubleshoot the app and this website.
@@ -435,6 +445,7 @@ export default function PrivacyPolicyPage() {
                   find and fix errors
                 </li>
                 <li>Reply to messages you send us</li>
+                <li>Read App Store reviews of the app and fix the problems they describe</li>
               </ul>
             </li>
             <li>
@@ -524,7 +535,7 @@ export default function PrivacyPolicyPage() {
               Device Data” and “Information automatically collected” in section 1, so that we can
               answer requests and fix problems. Our email providers receive the messages you send
               us, and Anthropic receives them as described in section 5, so that we can read and
-              answer them.
+              answer them. GitHub stores the copies of App Store reviews described in section 1.
             </li>
             <li>
               <strong>Apple and the catalog’s image server.</strong> When you use the map and place
