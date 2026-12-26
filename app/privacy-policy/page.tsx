@@ -535,7 +535,8 @@ export default function PrivacyPolicyPage() {
               Device Data” and “Information automatically collected” in section 1, so that we can
               answer requests and fix problems. Our email providers receive the messages you send
               us, and Anthropic receives them as described in section 5, so that we can read and
-              answer them. GitHub stores the copies of App Store reviews described in section 1.
+              answer them. GitHub stores the copies of App Store reviews described in section 1, and
+              Anthropic receives the reviews our AI assistants read, as described in section 5.
             </li>
             <li>
               <strong>Apple and the catalog’s image server.</strong> When you use the map and place
@@ -560,7 +561,7 @@ export default function PrivacyPolicyPage() {
           <p className="italic mb-4">
             In Short: No, with one exception that runs on your device: versions of the app with
             Check a Menu use Apple’s text recognition to read a menu photo. If you email us, AI
-            tools help us handle your message.
+            tools help us handle your message. They may read your App Store review too.
           </p>
           <p className="mb-4">
             Versions of the app with Check a Menu read the words in a menu photo with Apple’s text
@@ -573,7 +574,8 @@ export default function PrivacyPolicyPage() {
             passes the messages in those inboxes to Anthropic, which sorts them automatically, and
             that neither of them uses the messages to train models. Messages you send to
             support@whichcraft.beer may also go to the hello@blankslate.biz inbox, and the same then
-            applies to them.
+            applies to them. Our AI assistants may also read App Store reviews of the app, including
+            the copies described in section 1.
           </p>
         </section>
 
@@ -944,9 +946,10 @@ export default function PrivacyPolicyPage() {
             the app and this website work. Apple receives your location and place searches when you
             use the map and place features, and holds what the app keeps in your own iCloud. The
             catalog’s image server receives your IP address when the app loads a label image. Our
-            email providers and Anthropic receive the messages you send us. If our business is sold
-            or merged, information may also pass as described under “Business Transfers” in section
-            4.
+            email providers and Anthropic receive the messages you send us. GitHub stores the copies
+            of App Store reviews described in section 1, and Anthropic receives the reviews our AI
+            assistants read. If our business is sold or merged, information may also pass as
+            described under “Business Transfers” in section 4.
           </p>
           <p className="mb-4">
             We use your personal information only to run, secure, and troubleshoot the app and this
