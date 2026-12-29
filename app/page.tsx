@@ -32,8 +32,8 @@ export default function Home() {
               Remember what&apos;s worth ordering again
             </h1>
             <p className="max-w-[34rem] text-lg text-stout-mute md:text-xl">
-              The fastest way to track the beers you drink. No ads, no feeds, no noise—just you and
-              your brewlist.
+              A quick way to track the beers you drink. No ads, no feeds, no noise—just you and your
+              brewlist.
             </p>
             <DownloadButton />
           </div>
@@ -93,12 +93,11 @@ export default function Home() {
         <div className="grid grid-cols-1 items-center gap-10 px-6 pt-12 md:grid-cols-2 md:gap-16 md:px-12 md:pt-0 lg:px-16">
           <div className="md:py-24">
             <h2 className="display mb-6 text-4xl md:text-5xl lg:text-6xl">
-              Find any beer and remember if you liked it
+              Search for a beer and remember if you liked it
             </h2>
             <p className="text-lg leading-relaxed text-muted-foreground md:text-xl">
-              Find any beer from a comprehensive catalog of hundreds of thousands of brews
-              worldwide. Filter by liked, disliked, or browse everything you&apos;ve tried. Sort by
-              date or name—whatever makes sense to you.
+              Search a beer catalog by beer or brewery name. Filter by liked, disliked, or browse
+              everything you&apos;ve tried. Sort by date or name—whatever makes sense to you.
             </p>
           </div>
           <div className="flex h-[380px] justify-center overflow-hidden md:h-[560px] md:items-start">
@@ -124,7 +123,7 @@ export default function Home() {
           {
             Icon: Shield,
             title: 'Private by Design',
-            body: "Your tastings sync via iCloud. They're yours. We don't see them, we don't sell them, and we can't lose them in a data breach.",
+            body: "Your tastings sync via iCloud. They're yours. We don't see them and we don't sell them.",
           },
           {
             Icon: Ban,
@@ -134,7 +133,7 @@ export default function Home() {
           {
             Icon: Zap,
             title: 'Actually Fast',
-            body: 'Built with SwiftUI and SwiftData. Native iOS. No web wrappers, no lag, no waiting for things to load.',
+            body: 'Built for iPhone, with no web wrappers. Open the app, search, log, done.',
           },
         ].map(({ Icon, title, body }) => (
           <div key={title} className="rounded-[1.75rem] border border-border bg-card p-7 md:p-8">
@@ -153,8 +152,7 @@ export default function Home() {
         <div className="relative flex flex-col items-center">
           <h2 className="display mb-6 text-4xl md:text-6xl">Your brewlist, your way.</h2>
           <p className="mb-10 max-w-[600px] text-lg text-stout-mute md:text-xl">
-            Track beers without feeds or followers. Private iCloud sync, no ads ever, native iOS
-            speed.
+            Track beers without feeds or followers. Private iCloud sync, no ads ever.
           </p>
           <DownloadButton />
         </div>

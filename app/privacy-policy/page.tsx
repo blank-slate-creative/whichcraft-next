@@ -4,7 +4,7 @@ export default function PrivacyPolicyPage() {
   return (
     <div className="container mx-auto px-4 py-12 max-w-4xl">
       <h1 className="display mb-3 text-4xl md:text-5xl">PRIVACY POLICY</h1>
-      <p className="text-muted-foreground mb-8">Last updated December 26, 2026</p>
+      <p className="text-muted-foreground mb-8">Last updated December 29, 2026</p>
 
       <div className="space-y-6 text-foreground">
         <p>
@@ -20,9 +20,9 @@ export default function PrivacyPolicyPage() {
             that links to this Privacy Notice
           </li>
           <li>
-            Use WhichCraft. WhichCraft is the fastest way to track the beers you drink. No ads, no
-            feeds or public profiles, no noise—just you and your brewlist, shared only when you
-            choose to share it.
+            Use WhichCraft. WhichCraft is a quick way to track the beers you drink. No ads, no feeds
+            or public profiles, no noise—just you and your brewlist, shared only when you choose to
+            share it.
           </li>
           <li>Engage with us in other related ways, such as by emailing us</li>
         </ul>

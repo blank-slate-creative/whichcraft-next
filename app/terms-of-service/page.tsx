@@ -5,7 +5,7 @@ export default function TermsOfServicePage() {
   return (
     <div className="container mx-auto px-4 py-12 max-w-4xl">
       <h1 className="display mb-3 text-4xl md:text-5xl">TERMS OF SERVICE</h1>
-      <p className="text-muted-foreground mb-8">Last updated December 22, 2026</p>
+      <p className="text-muted-foreground mb-8">Last updated December 29, 2026</p>
 
       <div className="space-y-6 text-foreground">
         <section>
@@ -27,7 +27,7 @@ export default function TermsOfServicePage() {
             (collectively, the &ldquo;<strong>Services</strong>&rdquo;).
           </p>
           <p className="mt-4">
-            WhichCraft is the fastest way to track the beers you drink. No ads, no feeds or public
+            WhichCraft is a quick way to track the beers you drink. No ads, no feeds or public
             profiles, no noise—just you and your brewlist, shared only when you choose to share it.
           </p>
           <p className="mt-4">
