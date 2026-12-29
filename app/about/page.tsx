@@ -48,7 +48,7 @@ export default function AboutPage() {
                   </li>
                   <li className="flex items-start">
                     <GlassIcon className="mr-3 mt-0.5 h-5 w-5 shrink-0 text-amber-ink dark:text-gold" />
-                    <span>Find any beer in a catalog of hundreds of thousands</span>
+                    <span>Search a beer catalog by beer or brewery name</span>
                   </li>
                   <li className="flex items-start">
                     <GlassIcon className="mr-3 mt-0.5 h-5 w-5 shrink-0 text-amber-ink dark:text-gold" />
