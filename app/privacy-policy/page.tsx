@@ -341,10 +341,11 @@ export default function PrivacyPolicyPage() {
               read it. iCloud may show the people you invite your name or Apple Account contact
               details, and may show them to each other. You can stop sharing at any time. Once the
               stop reaches iCloud, the list leaves their app the next time it connects to iCloud. If
-              it can’t reach iCloud (for example, you are offline), WhichCraft still shows sharing
-              as off, but the list stays shared; the app tries the stop again each time you open
-              WhichCraft, so open it while you’re online before you share again, switch iCloud
-              accounts, or delete the app. What they already saw can’t be taken back.
+              the stop can’t reach iCloud (for example, you are offline), WhichCraft still shows
+              sharing as off, but the list stays shared. The app tries the stop again each time you
+              open WhichCraft on the device where you stopped sharing, so open it there while you’re
+              online before you share again, switch iCloud accounts, or delete the app. What they
+              already saw can’t be taken back.
             </li>
           </ul>
           <p className="mb-4">
