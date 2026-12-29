@@ -339,9 +339,11 @@ export default function PrivacyPolicyPage() {
               places, or photos. The list is stored in your iCloud and on the devices of the people
               you invite, under Apple’s privacy policy. It is never on our servers, and we cannot
               read it. iCloud may show the people you invite your name or Apple Account contact
-              details, and may show them to each other. You can stop sharing at any time; the list
-              then leaves their app the next time it connects to iCloud, but what they already saw
-              can’t be taken back.
+              details, and may show them to each other. You can stop sharing at any time. Once the
+              stop reaches iCloud, the list leaves their app the next time it connects to iCloud. If
+              it can’t reach iCloud (for example, you are offline), WhichCraft still shows sharing
+              as off, but the list stays shared; the app tries the stop again each time you open
+              WhichCraft. What they already saw can’t be taken back.
             </li>
           </ul>
           <p className="mb-4">
