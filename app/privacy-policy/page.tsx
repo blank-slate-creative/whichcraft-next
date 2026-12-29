@@ -338,14 +338,21 @@ export default function PrivacyPolicyPage() {
               it, and when you last had it, plus the optional title. It does not include your notes,
               places, or photos. The list is stored in your iCloud and on the devices of the people
               you invite, under Apple’s privacy policy. It is never on our servers, and we cannot
-              read it. iCloud may show the people you invite your name or Apple Account contact
-              details, and may show them to each other. You can stop sharing at any time. Once the
-              stop reaches iCloud, the list leaves their app the next time it connects to iCloud. If
-              the stop can’t reach iCloud (for example, you are offline), WhichCraft still shows
-              sharing as off, but the list stays shared. The app tries the stop again each time you
-              open WhichCraft on the device where you stopped sharing, so open it there while you’re
-              online before you share again, switch iCloud accounts, or delete the app. What they
-              already saw can’t be taken back.
+              read it. In WhichCraft 1.9 and later, if you share a live list, the app also keeps on
+              your device a code made from the identifier Apple gives the app for your iCloud
+              account, so it can tell that account from another. We don’t receive it. iCloud may
+              show the people you invite your name or Apple Account contact details, and may show
+              them to each other. You can stop sharing at any time. Once the stop reaches iCloud,
+              the list leaves their app the next time it connects to iCloud. Until the stop reaches
+              iCloud (for example, while you are offline), the list stays shared. In WhichCraft 1.9
+              and later, the Share Brewlist screen says sharing hasn’t ended yet and has a Try Again
+              button, and the app tries again when you open it on the device where you stopped
+              sharing, signed in to the iCloud account you shared from. If it can’t tell which
+              sharing you stopped, it waits for you to tap Try Again. Don’t delete the app until the
+              stop has finished. Earlier versions show sharing as off while the list stays shared,
+              and try the stop again when you open the app on that device, so open it there while
+              you’re online before you share again, switch iCloud accounts, or delete the app. What
+              they already saw can’t be taken back.
             </li>
           </ul>
           <p className="mb-4">
