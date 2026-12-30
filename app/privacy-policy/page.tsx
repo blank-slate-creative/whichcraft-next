@@ -4,7 +4,7 @@ export default function PrivacyPolicyPage() {
   return (
     <div className="container mx-auto px-4 py-12 max-w-4xl">
       <h1 className="display mb-3 text-4xl md:text-5xl">PRIVACY POLICY</h1>
-      <p className="text-muted-foreground mb-8">Last updated December 29, 2026</p>
+      <p className="text-muted-foreground mb-8">Last updated December 30, 2026</p>
 
       <div className="space-y-6 text-foreground">
         <p>
