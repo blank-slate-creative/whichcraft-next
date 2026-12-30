@@ -1,9 +1,16 @@
+import type { Metadata } from 'next';
 import { Button } from '@/components/ui/button';
 import { PhoneMockup } from '@/components/landing/PhoneMockup';
 import { MarkLayer, WedgeDivider } from '@/components/brand/Brand';
 import { Shield, Zap, Ban, Apple } from 'lucide-react';
 import Image from 'next/image';
-import { APP_STORE_URL } from '@/lib/constants';
+import { APP_STORE_ID, APP_STORE_URL } from '@/lib/constants';
+
+// Apple's Smart App Banner, on the home page only. Set it here, not in the layout: /l inherits the
+// layout, and its address can hold a shared list. The app id only: no app-argument, no affiliate data.
+export const metadata: Metadata = {
+  itunes: { appId: APP_STORE_ID },
+};
 
 function DownloadButton({ className }: { className?: string }) {
   return (
