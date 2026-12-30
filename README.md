@@ -11,9 +11,13 @@ It is a small marketing site. It has no accounts, no database, and no server-sid
 | `/about` | About WhichCraft |
 | `/privacy-policy` | Privacy Policy |
 | `/terms-of-service` | Terms of Service |
+| `/support` | Support |
 | `/l` | Reader for a brew list shared from the app (see below) |
 
 The App Store link lives in one place, `lib/constants.ts`. Every download button imports it.
+
+`app/sitemap.ts` lists the pages search engines are told about (add a new public page there), and
+`app/robots.ts` serves `/robots.txt`, which points to it.
 
 ## Run it
 
