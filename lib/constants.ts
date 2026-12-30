@@ -8,7 +8,7 @@ export const APP_STORE_ID = '6756764793';
 export const APP_STORE_URL = `https://apps.apple.com/us/app/whichcraft-beer-tracker/id${APP_STORE_ID}`;
 
 /**
- * The host that serves the site: whichcraft.beer redirects here. The sitemap and robots.txt list
- * final addresses, not ones that redirect. If the primary domain changes on Vercel, change this.
+ * The host that serves the site: www.whichcraft.beer is to redirect here. The sitemap and
+ * robots.txt list final addresses, not ones that redirect.
  */
-export const SITE_ORIGIN = 'https://www.whichcraft.beer';
+export const SITE_ORIGIN = 'https://whichcraft.beer';

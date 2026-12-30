@@ -29,6 +29,10 @@ npm-debug.log*
 # vercel
 .vercel
 
+# wrangler
+.wrangler/
+.dev.vars*
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
