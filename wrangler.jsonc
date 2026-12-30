@@ -1,0 +1,24 @@
+// whichcraft.beer on Cloudflare Workers: static files only, from ./out (`npm run build`).
+// Redirects and response headers are in public/_redirects and public/_headers.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "whichcraft-web",
+  "compatibility_date": "2026-09-01",
+  "assets": {
+    "directory": "./out",
+    // /about serves about.html, and /about/ and /about.html redirect to /about.
+    "html_handling": "drop-trailing-slash",
+    // Serve out/404.html, with a 404 status, for a path with no file and no redirect.
+    "not_found_handling": "404-page"
+  },
+  // The bare domain, and a name for checking the site through the zone before the bare domain moves.
+  "routes": [
+    { "pattern": "whichcraft.beer/*", "zone_name": "whichcraft.beer" },
+    { "pattern": "cutover-test.whichcraft.beer/*", "zone_name": "whichcraft.beer" }
+  ],
+  "workers_dev": false,
+  "preview_urls": true,
+  // No Worker logs, no traces and no Logpush.
+  "observability": { "enabled": false },
+  "logpush": false
+}

@@ -1,37 +1,16 @@
 import type { NextConfig } from 'next';
 const nextConfig: NextConfig = {
-  /* config options here */
-  output: 'standalone',
+  // A static export: `next build` writes the whole site to ./out, and Cloudflare Workers serves it
+  // as static assets (wrangler.jsonc). There is no server, so redirects and response headers are
+  // in public/_redirects and public/_headers.
+  output: 'export',
   reactStrictMode: true,
-  poweredByHeader: false,
   compiler: {
     removeConsole: process.env.NODE_ENV === 'production',
   },
+  // No image optimizer without a server: the screenshots are committed at the size the pages need.
+  images: { unoptimized: true },
   turbopack: {},
-  async redirects() {
-    // The App Store listing names the short paths (blank-slate issue 1477). They returned 404.
-    return [
-      { source: '/privacy', destination: '/privacy-policy', permanent: true },
-      { source: '/terms', destination: '/terms-of-service', permanent: true },
-    ];
-  },
-  async headers() {
-    return [
-      {
-        // The file has no extension, so Apple's check needs the JSON type said outright.
-        source: '/.well-known/apple-app-site-association',
-        headers: [{ key: 'Content-Type', value: 'application/json' }],
-      },
-      {
-        // Shared brew lists live in the link itself and must never be indexed or leak a referrer.
-        source: '/l',
-        headers: [
-          { key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' },
-          { key: 'Referrer-Policy', value: 'no-referrer' },
-        ],
-      },
-    ];
-  },
 };
 
 export default nextConfig;

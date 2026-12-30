@@ -56,8 +56,8 @@ export default function Home() {
               <Image
                 src="/screens/brewlist.jpg"
                 alt="The Brewlist screen: beers with their brewery, style, date and an Absolutely! rating"
-                width={1206}
-                height={2620}
+                width={900}
+                height={1955}
                 sizes="(min-width: 1024px) 330px, 300px"
                 className="h-auto w-full"
                 priority
@@ -85,8 +85,8 @@ export default function Home() {
               <Image
                 src="/screens/add-tasting.jpg"
                 alt="The Add brew screen for Zombie Dust, asking Would drink again? with Absolutely! and Nope buttons"
-                width={1206}
-                height={2620}
+                width={900}
+                height={1955}
                 sizes="300px"
                 className="h-auto w-full"
               />
@@ -112,8 +112,8 @@ export default function Home() {
               <Image
                 src="/screens/search.jpg"
                 alt="The search screen: a Search for beers field above Recently Saved beers with their brewery, style and an Absolutely! or Nope rating"
-                width={1206}
-                height={2622}
+                width={900}
+                height={1957}
                 sizes="300px"
                 className="h-auto w-full"
               />
