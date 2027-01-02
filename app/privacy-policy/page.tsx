@@ -323,10 +323,11 @@ export default function PrivacyPolicyPage() {
               <em>Snapshot link.</em> The list travels inside the link itself: up to 50 beers, each
               with its name, producer, style, ABV, catalog ID, and whether you liked it, plus the
               optional title you write. It does not include your notes, places, photos, or dates.
-              Anyone who has the link can open it, in the WhichCraft app or on whichcraft.beer, and
-              it does not change after you send it. Browsers do not send the part of the link that
-              holds the list to our website’s server; the page reads it on your device. Because we
-              never hold the list, we cannot change, track, or revoke a link once you send it.
+              Anyone who has the link can open it on whichcraft.beer, or in the WhichCraft app
+              unless the app is closed because of an age range, and it does not change after you
+              send it. Browsers do not send the part of the link that holds the list to our
+              website’s server; the page reads it on your device. Because we never hold the list, we
+              cannot change, track, or revoke a link once you send it.
             </li>
             <li>
               <em>Live list.</em> On iPhone and iPad, where the app offers it, you can share a list
@@ -342,10 +343,11 @@ export default function PrivacyPolicyPage() {
               your device a code made from the identifier Apple gives the app for your iCloud
               account, so it can tell that account from another. We don’t receive it. iCloud may
               show the people you invite your name or Apple Account contact details, and may show
-              them to each other. You can stop sharing at any time. Once the stop reaches iCloud,
-              the list leaves their app the next time it connects to iCloud. Until the stop reaches
-              iCloud (for example, while you are offline), the list stays shared. In WhichCraft 1.9
-              and later, the Share Brewlist screen says sharing hasn’t ended yet and has a Try Again
+              them to each other. You can stop sharing at any time. If WhichCraft is closed because
+              of an age range, see Age range for how to stop. Once the stop reaches iCloud, the list
+              leaves their app the next time it connects to iCloud. Until the stop reaches iCloud
+              (for example, while you are offline), the list stays shared. In WhichCraft 1.9 and
+              later, the Share Brewlist screen says sharing hasn’t ended yet and has a Try Again
               button, and the app tries again when you open it on the device where you stopped
               sharing, signed in to the iCloud account you shared from. If it can’t tell which
               sharing you stopped, it waits for you to tap Try Again. Don’t delete the app until the
@@ -357,13 +359,52 @@ export default function PrivacyPolicyPage() {
           </ul>
           <p className="mb-4">
             If a list someone shared with you concerns you, you can remove a live list from your app
-            at any time, and you can tell us at{' '}
+            at any time, except while WhichCraft is closed because of an age range, when shared
+            lists don’t open and can’t be removed there, and you can tell us at{' '}
             <a href="mailto:support@whichcraft.beer" className="text-primary hover:underline">
               support@whichcraft.beer
             </a>
             . Because we do not store shared lists, we cannot edit or delete one. We reply within 24
             hours to reports of objectionable content in a shared list, and help you stop seeing the
             list.
+          </p>
+
+          <h3 className="text-xl font-semibold mt-6 mb-3">Age range</h3>
+          <p className="mb-4">
+            From version 1.9, where Apple tells WhichCraft that the law requires it, WhichCraft asks
+            Apple for your age range: under 13, 13 to 15, 16 to 17, or 18 and over. Apple may use
+            different ages where local law sets them. Apple gives WhichCraft the range, not your
+            birth date. WhichCraft uses it on your device to decide whether it is open to you. It
+            doesn’t keep the range, and doesn’t send it to us or anyone else.
+          </p>
+          <p className="mb-4">
+            If the range could be under 18, WhichCraft closes to new use. You can still read your
+            Brewlist and delete tastings, but you can’t search, add or edit tastings, open or change
+            your saved places, start sharing, accept an invitation, or open or remove lists shared
+            with you. Closing deletes nothing you saved. While WhichCraft is closed you can tap
+            Check Again at any time, and it opens again when Apple gives a range of 18 and over.
+          </p>
+          <p className="mb-4">
+            If you already share a live Brewlist, closing doesn’t end it. It stays shared with the
+            people you invited until you stop it, and WhichCraft can still update it with changes to
+            your Brewlist. The closed screen has Stop Sharing on your iPhone or iPad when you’re
+            online and signed in to the iCloud account you shared from. Until a stop reaches iCloud,
+            the list stays shared.
+          </p>
+          <p className="mb-4">
+            If you decline, or Apple gives no range, nothing changes: an open WhichCraft stays open
+            and a closed one stays closed. Once Apple has given a range that WhichCraft can save, it
+            doesn’t ask again by itself for about a year, even if you later decline a Check Again.
+            Otherwise it may ask again when you next open it.
+          </p>
+          <p className="mb-4">
+            WhichCraft keeps only whether it is closed and the date Apple answered, in one file on
+            your device. It marks that file to be left out of backups. Apple treats that mark as
+            guidance, not a guarantee, and if marking fails, a file that says closed is kept anyway,
+            so a backup could include it. The file stays until a new answer replaces or removes it,
+            or you delete WhichCraft from your iPhone or iPad. If WhichCraft can’t save an answer
+            that closes it, it may open as usual the next time you start it, until Apple gives such
+            a range again.
           </p>
         </section>
 
@@ -646,13 +687,13 @@ export default function PrivacyPolicyPage() {
             We do not knowingly collect, solicit data from, or market to children under 18 years of
             age or the equivalent age as specified by law in your jurisdiction, nor do we knowingly
             sell such personal information. By using the Services, you represent that you are at
-            least 18 or the equivalent age as specified by law in your jurisdiction or that you are
-            the parent or guardian of such a minor and consent to such minor dependent’s use of the
-            Services. If we learn that personal information from users less than 18 years of age or
-            the equivalent age as specified by law in your jurisdiction has been collected, we will
-            take reasonable measures to promptly delete such data from our records. If you become
-            aware of any data we may have collected from children under age 18 or the equivalent age
-            as specified by law in your jurisdiction, please contact us at{' '}
+            least 18 years old and are not a minor in the jurisdiction in which you reside. People
+            under 18 are not permitted to use the Services. If we learn that personal information
+            from users less than 18 years of age or the equivalent age as specified by law in your
+            jurisdiction has been collected, we will take reasonable measures to promptly delete
+            such data from our records. If you become aware of any data we may have collected from
+            children under age 18 or the equivalent age as specified by law in your jurisdiction,
+            please contact us at{' '}
             <a href="mailto:privacy@blankslate.biz" className="text-primary hover:underline">
               privacy@blankslate.biz
             </a>
@@ -667,8 +708,10 @@ export default function PrivacyPolicyPage() {
             European Economic Area (EEA), United Kingdom (UK), Switzerland, and Canada, you have
             rights that allow you greater access to and control over your personal information.
             WhichCraft has no user accounts: your brewlist is kept on your devices and in your own
-            iCloud, where you can review, change, or delete it at any time. A list you choose to
-            share also reaches the people you share it with.
+            iCloud, where you can review, change, or delete it at any time. One exception: while
+            WhichCraft is closed because of an age range, you can read your Brewlist and delete
+            tastings in the app, but not add or change anything (see Age range in section 1). A list
+            you choose to share also reaches the people you share it with.
           </p>
           <p className="mb-4">
             In some regions (like the EEA, UK, Switzerland, and Canada), you have certain rights
