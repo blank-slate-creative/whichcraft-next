@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
-    "start": "next start",
+    "start": "wrangler dev",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@next/eslint-plugin-next": "^15.2.1",
-    "@types/node": "22.10.2",
+    "@types/node": "^22.20.8",
     "@types/react": "^19.0.2",
     "@types/react-dom": "^19.0.2",
     "@typescript-eslint/eslint-plugin": "^8.0",
@@ -43,10 +43,14 @@
     "tailwindcss": "3.4.17",
     "tailwindcss-animate": "^1.0.7",
     "typescript": "^5.8.2",
-    "vitest": "^3.2.7"
+    "vitest": "^4.1.12",
+    "wrangler": "4.177.0"
+  },
+  "overrides": {
+    "vite": "^7.3.8"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.19.0"
   },
   "packageManager": "npm@11.2.0"
 }

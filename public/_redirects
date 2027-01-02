@@ -1,0 +1,6 @@
+# The App Store listing names the short paths. A rule does not cover the trailing-slash form of its
+# path, so each of those has its own line.
+/privacy /privacy-policy 308
+/privacy/ /privacy-policy 308
+/terms /terms-of-service 308
+/terms/ /terms-of-service 308

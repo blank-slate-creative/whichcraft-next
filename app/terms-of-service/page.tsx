@@ -5,7 +5,7 @@ export default function TermsOfServicePage() {
   return (
     <div className="container mx-auto px-4 py-12 max-w-4xl">
       <h1 className="display mb-3 text-4xl md:text-5xl">TERMS OF SERVICE</h1>
-      <p className="text-muted-foreground mb-8">Last updated December 29, 2026</p>
+      <p className="text-muted-foreground mb-8">Last updated December 30, 2026</p>
 
       <div className="space-y-6 text-foreground">
         <section>
@@ -18,8 +18,8 @@ export default function TermsOfServicePage() {
           </p>
           <p className="mt-4">
             We operate the website{' '}
-            <a href="https://www.whichcraft.beer" className="text-primary hover:underline">
-              https://www.whichcraft.beer
+            <a href="https://whichcraft.beer" className="text-primary hover:underline">
+              https://whichcraft.beer
             </a>{' '}
             (the &ldquo;<strong>Site</strong>&rdquo;), the mobile application WhichCraft (the &ldquo;
             <strong>App</strong>&rdquo;), as well as any other related products and services that
@@ -640,12 +640,13 @@ export default function TermsOfServicePage() {
           <p>
             We care about data privacy and security. Please review our Privacy Policy:{' '}
             <Link href="/privacy-policy" className="text-primary hover:underline">
-              https://www.whichcraft.beer/privacy-policy
+              https://whichcraft.beer/privacy-policy
             </Link>
             . By using the Services, you agree to be bound by our Privacy Policy, which is
-            incorporated into these Legal Terms. Please be advised the Services are hosted in the
-            United States. If you access the Services from any other region of the world with laws
-            or other requirements governing personal data collection, use, or disclosure that differ
+            incorporated into these Legal Terms. Please be advised the Services are operated from
+            the United States, and our service providers may handle your requests in other
+            countries. If you access the Services from any other region of the world with laws or
+            other requirements governing personal data collection, use, or disclosure that differ
             from applicable laws in the United States, then through your continued use of the
             Services, you are transferring your data to the United States, and you expressly consent
             to have your data transferred to and processed in the United States.

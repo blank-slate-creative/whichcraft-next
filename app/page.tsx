@@ -1,9 +1,16 @@
+import type { Metadata } from 'next';
 import { Button } from '@/components/ui/button';
 import { PhoneMockup } from '@/components/landing/PhoneMockup';
 import { MarkLayer, WedgeDivider } from '@/components/brand/Brand';
 import { Shield, Zap, Ban, Apple } from 'lucide-react';
 import Image from 'next/image';
-import { APP_STORE_URL } from '@/lib/constants';
+import { APP_STORE_ID, APP_STORE_URL } from '@/lib/constants';
+
+// Apple's Smart App Banner, on the home page only. Set it here, not in the layout: /l inherits the
+// layout, and its address can hold a shared list. The app id only: no app-argument, no affiliate data.
+export const metadata: Metadata = {
+  itunes: { appId: APP_STORE_ID },
+};
 
 function DownloadButton({ className }: { className?: string }) {
   return (
@@ -49,8 +56,8 @@ export default function Home() {
               <Image
                 src="/screens/brewlist.jpg"
                 alt="The Brewlist screen: beers with their brewery, style, date and an Absolutely! rating"
-                width={1206}
-                height={2620}
+                width={900}
+                height={1955}
                 sizes="(min-width: 1024px) 330px, 300px"
                 className="h-auto w-full"
                 priority
@@ -78,8 +85,8 @@ export default function Home() {
               <Image
                 src="/screens/add-tasting.jpg"
                 alt="The Add brew screen for Zombie Dust, asking Would drink again? with Absolutely! and Nope buttons"
-                width={1206}
-                height={2620}
+                width={900}
+                height={1955}
                 sizes="300px"
                 className="h-auto w-full"
               />
@@ -105,8 +112,8 @@ export default function Home() {
               <Image
                 src="/screens/search.jpg"
                 alt="The search screen: a Search for beers field above Recently Saved beers with their brewery, style and an Absolutely! or Nope rating"
-                width={1206}
-                height={2622}
+                width={900}
+                height={1957}
                 sizes="300px"
                 className="h-auto w-full"
               />
