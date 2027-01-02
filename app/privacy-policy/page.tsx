@@ -347,14 +347,15 @@ export default function PrivacyPolicyPage() {
               of an age range, see Age range for how to stop. Once the stop reaches iCloud, the list
               leaves their app the next time it connects to iCloud. Until the stop reaches iCloud
               (for example, while you are offline), the list stays shared. In WhichCraft 1.9 and
-              later, the Share Brewlist screen says sharing hasn’t ended yet and has a Try Again
-              button, and the app tries again when you open it on the device where you stopped
-              sharing, signed in to the iCloud account you shared from. If it can’t tell which
-              sharing you stopped, it waits for you to tap Try Again. Don’t delete the app until the
-              stop has finished. Earlier versions show sharing as off while the list stays shared,
-              and try the stop again when you open the app on that device, so open it there while
-              you’re online before you share again, switch iCloud accounts, or delete the app. What
-              they already saw can’t be taken back.
+              later, until the stop has finished, the Share Brewlist screen, or the closed screen if
+              WhichCraft is closed because of an age range, says sharing hasn’t ended yet and has a
+              Try Again button. The app also tries again when you open it on the device where you
+              stopped sharing, signed in to the iCloud account you shared from. If it can’t tell
+              which sharing you stopped, it waits for you to tap Try Again. Don’t delete the app
+              until the stop has finished. Earlier versions show sharing as off while the list stays
+              shared, and try the stop again when you open the app on that device, so open it there
+              while you’re online before you share again, switch iCloud accounts, or delete the app.
+              What they already saw can’t be taken back.
             </li>
           </ul>
           <p className="mb-4">

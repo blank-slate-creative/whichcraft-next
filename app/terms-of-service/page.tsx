@@ -526,9 +526,11 @@ export default function TermsOfServicePage() {
           <p className="mt-4">
             We do not host shared lists. A snapshot link carries its list inside the link, and a
             live list is stored in your iCloud and on the devices of the people you invite, who can
-            view it but not change it. We do not review or verify what a shared list says. If a
-            list someone shares with you is offensive or abusive, you can remove a live list from
-            your app at any time, and you can report it to us at{' '}
+            view it but not change it. We do not review or verify what a shared list says. If a list
+            someone shares with you is offensive or abusive, you can remove a live list from your
+            app at any time, except while WhichCraft is closed because of an age range, when shared
+            lists don’t open and can’t be removed there (see Age range in the Privacy Policy), and
+            you can report it to us at{' '}
             <a href="mailto:support@whichcraft.beer" className="text-primary hover:underline">
               support@whichcraft.beer
             </a>

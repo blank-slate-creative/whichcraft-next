@@ -60,11 +60,11 @@ export default function SupportPage() {
         <section className="space-y-3">
           <h2 className="display text-3xl">If WhichCraft is closed because of an age range</h2>
           <p>
-            Where Apple tells WhichCraft that the law requires it, WhichCraft asks Apple for your
-            age range, and closes to new use if the range could be under 18. Closing deletes nothing
-            you saved. You can still read your Brewlist and delete tastings. Tap Check Again on the
-            closed screen to ask Apple again at any time. Lists shared with you don&apos;t open
-            while the app is closed, so to report one, email{' '}
+            From version 1.9, where Apple tells WhichCraft that the law requires it, WhichCraft asks
+            Apple for your age range, and closes to new use if the range could be under 18. Closing
+            deletes nothing you saved. You can still read your Brewlist and delete tastings. Tap
+            Check Again on the closed screen to ask Apple again at any time. Lists shared with you
+            don&apos;t open while the app is closed, so to report one, email{' '}
             <a
               href={`mailto:${SUPPORT_EMAIL}`}
               className="text-primary underline underline-offset-4"
